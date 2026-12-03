@@ -37,7 +37,7 @@
 
   ## 💡</br>Daily Tip
 <!--START_SECTION:zDailyTip-->
-❤️ "You’re never alone, okay? There will always be people here for you, hugs! ^-^"
+🐾 "Make your OC in Blockbench, it’s way more expressive than you think :3"
 <!--END_SECTION:zDailyTip-->
   
 
