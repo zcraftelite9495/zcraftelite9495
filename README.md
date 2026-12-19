@@ -37,7 +37,7 @@
 
   ## 💡</br>Daily Tip
 <!--START_SECTION:zDailyTip-->
-🧁 "A cute aesthetic can make you happier to use your programs."
+🐾 "Make your OC in Blockbench, it’s way more expressive than you think :3"
 <!--END_SECTION:zDailyTip-->
   
 
